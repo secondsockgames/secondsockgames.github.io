@@ -52,9 +52,9 @@ nav{display:flex;flex-wrap:wrap;gap:0 20px;font-weight:700}nav a{display:inline-
 .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 5vw}.facts dt{font-weight:800;font-size:21px}
 .end h2+p{margin-top:8px}.end{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
 /* reading pages */
-.text{padding:clamp(34px,5vw,70px) var(--side) 80px}.text>*{max-width:42em;margin-inline:auto}
+.text{padding:clamp(34px,5vw,70px) var(--side) 80px}.text>*{max-width:756px;margin-inline:auto}
 .text h1{font:400 clamp(38px,5.4vw,60px)/1.02 "Bagel Fat One","Arial Rounded MT Bold",sans-serif;margin-bottom:14px}
-.text h2{font-size:26px;margin-top:38px;margin-bottom:8px}.text p+p{margin-top:12px}.text ul{list-style:disc;padding-left:1.2em;display:grid;gap:7px;margin-top:10px}
+.text h2{font-size:26px;margin-top:38px;margin-bottom:8px}.text p+p{margin-top:12px}.text ul,.text ol{list-style:disc;padding-left:1.2em;display:grid;gap:7px;margin-top:10px}.text ol{list-style:decimal}.text ol+p{margin-top:14px}.text .btn{margin-block:6px}
 .short{background:#ffe9bd;border-radius:18px;padding:20px 24px;margin-top:24px;margin-bottom:0;font-size:20px;line-height:1.42}
 .mail{font:400 clamp(21px,4.6vw,40px)/1.15 "Bagel Fat One","Arial Rounded MT Bold",sans-serif;overflow-wrap:anywhere;display:inline-block;margin-block:22px;color:var(--red)}
 footer{background:var(--night);color:#fff;padding:36px var(--side) 44px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}footer{align-items:center}footer nav{font-weight:500}.mark{display:flex;align-items:center;gap:14px}.mark img{height:64px;width:auto}.run footer{background:#10163a}

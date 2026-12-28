@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wonky Castle</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script type="module" crossorigin src="./game.js"></script>
+  <link rel="stylesheet" crossorigin href="./index.css">
+<meta name="robots" content="noindex">
+<style>.demo{display:inline-block;margin:6px auto 0;padding:3px 14px;border-radius:99px;background:#ffcf4a;color:#12182e;font-weight:800}</style>
+</head>
+<body>
+<canvas id="world" aria-label="Your castle and the land around it"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<div id="hud" hidden>
+  <div id="scouts"></div>
+  <header>
+    <div id="day" class="plaque"></div>
+    <div id="keepbar" class="plaque" hidden></div>
+    <nav id="menu"></nav>
+  </header>
+  <div id="view" role="toolbar" aria-label="View"></div>
+  <p id="hint" role="status"></p>
+  <div id="dock">
+    <div id="panel"></div>
+    <div id="bar"><div id="tools" role="toolbar" aria-label="Building tools"></div><div id="go"></div></div>
+  </div>
+</div>
+<div id="little" class="kids" hidden></div>
+<div id="quest" class="kids" hidden></div>
+<div id="toast" role="alert"></div>
+<div id="tip" aria-hidden="true"></div>
+<div id="sheet"><section class="loading"><h1>Wonky Castle</h1><p>Raising the walls…</p></section></div>
+</body>
+</html>

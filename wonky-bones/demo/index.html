@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wonky Bones</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script type="module" crossorigin src="./game.js"></script>
+  <link rel="stylesheet" crossorigin href="./index.css">
+<meta name="robots" content="noindex">
+<style>.demo{display:inline-block;margin:6px auto 0;padding:3px 14px;border-radius:99px;background:#ffcf4a;color:#12182e;font-weight:800}</style>
+</head>
+<body>
+<canvas id="world" aria-label="A castle at night, and the field in front of it"></canvas>
+<div id="touch"></div>
+<div id="skull" aria-hidden="true"></div>
+<div id="warn" aria-hidden="true"></div>
+<div id="flash" aria-hidden="true"></div>
+<div id="hud" hidden>
+  <div id="left"><div id="life" role="status"></div><div id="shield" role="img"><b><i></i></b></div></div>
+  <div id="pot" role="status"></div>
+  <div id="gate" hidden><i></i></div>
+  <div id="corner"></div>
+  <div id="stick" aria-hidden="true"><i></i></div>
+  <button id="guard" type="button"></button>
+  <button id="hit" type="button" hidden></button>
+  <div id="act"></div>
+</div>
+<div id="map" hidden></div>
+<div id="camp" hidden></div>
+<div id="sheet"><section class="loading"><h1>Wonky Bones</h1><p>Waking the skeletons…</p></section></div>
+</body>
+</html>

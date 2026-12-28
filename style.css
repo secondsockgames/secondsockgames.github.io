@@ -1,0 +1,63 @@
+/* The lettering is part of the website, so that no other company's server is asked for it. */
+@font-face{font-family:"Bagel Fat One";font-display:swap;src:url(fonts/bagel-fat-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Grenze Gotisch";font-weight:700;font-display:swap;src:url(fonts/grenze-gotisch-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(fonts/alegreya-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(fonts/alegreya-sans-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:800;font-display:swap;src:url(fonts/alegreya-sans-latin-800-normal.woff2) format("woff2")}
+:root{color-scheme:light;--sun:#ffb938;--ink:#1b2148;--night:#1a2050;--red:#c22f3b;--mint:#7dffa8;--side:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:500 18px/1.5 "Alegreya Sans","Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{line-height:1.05;text-wrap:balance}
+h2{font:400 clamp(28px,4vw,42px)/1.05 "Bagel Fat One","Arial Rounded MT Bold",sans-serif}
+h3{font-weight:800;font-size:23px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.18em}a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:6px}
+header{background:var(--sun);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:10px var(--side)}
+header a{text-decoration:none}
+.home{display:flex;align-items:center;gap:8px;font:400 21px/1 "Bagel Fat One","Arial Rounded MT Bold",sans-serif;min-height:44px}.home img{height:46px;width:auto}
+nav{display:flex;flex-wrap:wrap;gap:0 20px;font-weight:700}nav a{display:inline-flex;align-items:center;min-height:44px}nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:6px 26px;border-radius:14px;background:var(--red);color:#fff;font-weight:800;font-size:20px;text-decoration:none;box-shadow:0 4px 0 #7d1a24}
+.btn:hover{filter:brightness(1.08)}.btn:active{transform:translateY(3px);box-shadow:0 1px 0 #7d1a24}
+.btn.bone{background:#fff;color:var(--ink);box-shadow:0 4px 0 #0003}.run .btn.go,.btn.mint{background:var(--mint);color:#10301f;box-shadow:0 4px 0 #2f9c5d}
+.row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+/* home */
+.line{background:var(--sun);overflow:hidden}.line svg{display:block;width:100%;height:max(180px,23.6vw)}
+.hang{transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate}.hang:nth-of-type(2n){animation-duration:6.3s;animation-direction:alternate-reverse}
+@keyframes sway{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+.hello{background:var(--sun);padding:6px var(--side) clamp(30px,4vw,52px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:12px 5vw;align-items:center}
+.hello h1 img{width:100%;max-width:760px}
+.hello p{font-size:clamp(19px,1.7vw,23px);line-height:1.4;max-width:34em}
+.two{display:grid;grid-template-columns:1fr 1fr}
+.game{position:relative;display:flex;align-items:flex-end;min-height:min(78vh,720px);color:#fff;background:var(--night);overflow:hidden;isolation:isolate}
+.game>img,.top>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.game>img{height:74%}.top>img{width:122%;max-width:none}
+.game::after,.top::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#1a205000 38%,#1a2050 74%)}
+.top::after{background:linear-gradient(90deg,#1a2050e6 12%,#1a205000 62%)}
+.game>div{padding:28px var(--side) 40px;display:grid;gap:14px;max-width:680px}
+.game h2,.top h1{font:700 clamp(52px,6.4vw,92px)/.95 "Grenze Gotisch","Palatino Linotype",Georgia,serif}
+.band{padding:clamp(40px,5.5vw,80px) var(--side)}.band>*{max-width:1240px;margin-inline:auto}
+.band>h2+*{margin-top:26px}.band>p.lead{font-size:21px;line-height:1.45;max-width:none}.band>p.lead>span{display:block;max-width:40em}
+.nos{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.nos b{display:block;font:400 clamp(26px,2.9vw,38px)/1.05 "Bagel Fat One","Arial Rounded MT Bold",sans-serif;margin-bottom:8px;color:var(--red)}
+.band>h2+.nos{margin-top:30px}
+/* a game's own page */
+.top{position:relative;isolation:isolate;display:flex;align-items:flex-end;min-height:min(80vh,760px);color:#fff;background:var(--night);overflow:hidden}
+.top>div{padding:30px 0 56px var(--side);display:grid;gap:16px;max-width:min(46vw,760px)}.top p{font-size:clamp(20px,1.9vw,25px);line-height:1.35}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}.cards.four{grid-template-columns:repeat(2,1fr)}
+.cards li{display:grid;align-content:start;gap:8px}.cards img{border-radius:18px;aspect-ratio:8/5;object-fit:cover;width:100%;margin-bottom:6px}.cards small{font-size:16px;font-weight:700;opacity:.85}
+.dark{background:var(--night);color:#fff}.sun{background:var(--sun)}
+.split{display:grid;grid-template-columns:1.1fr 1fr;gap:5vw;align-items:center}.split img{border-radius:18px}.split>div{display:grid;gap:14px}
+.crew{display:grid;grid-template-columns:repeat(5,1fr);gap:22px}.crew h3{color:var(--mint);font-size:26px;margin-bottom:4px}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:22px 5vw}.facts dt{font-weight:800;font-size:21px}
+.end h2+p{margin-top:8px}.end{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between}
+/* reading pages */
+.text{padding:clamp(34px,5vw,70px) var(--side) 80px}.text>*{max-width:42em;margin-inline:auto}
+.text h1{font:400 clamp(38px,5.4vw,60px)/1.02 "Bagel Fat One","Arial Rounded MT Bold",sans-serif;margin-bottom:14px}
+.text h2{font-size:26px;margin-top:38px;margin-bottom:8px}.text p+p{margin-top:12px}.text ul{list-style:disc;padding-left:1.2em;display:grid;gap:7px;margin-top:10px}
+.short{background:#ffe9bd;border-radius:18px;padding:20px 24px;margin-top:24px;margin-bottom:0;font-size:20px;line-height:1.42}
+.mail{font:400 clamp(21px,4.6vw,40px)/1.15 "Bagel Fat One","Arial Rounded MT Bold",sans-serif;overflow-wrap:anywhere;display:inline-block;margin-block:22px;color:var(--red)}
+footer{background:var(--night);color:#fff;padding:36px var(--side) 44px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between}footer{align-items:center}footer nav{font-weight:500}.mark{display:flex;align-items:center;gap:14px}.mark img{height:64px;width:auto}.run footer{background:#10163a}
+@media(max-width:900px){.nos{grid-template-columns:1fr 1fr}.crew{grid-template-columns:1fr 1fr}.cards{grid-template-columns:1fr}.cards.four{grid-template-columns:1fr 1fr}.split{grid-template-columns:1fr}}
+@media(max-width:700px){.hello,.two,.facts,.cards.four{grid-template-columns:1fr}.game{min-height:600px}.game>img{height:62%}.game::after{background:linear-gradient(#1a205000 34%,#1a2050 62%)}.top{min-height:640px}.top>div{max-width:none;padding-right:var(--side)}.top>img{width:100%;height:66%}.top::after{background:linear-gradient(#1a205000 40%,#1a2050 66%)}nav{gap:0 16px;font-size:17px}.btn{padding:6px 20px}}
+@media(prefers-reduced-motion:reduce){.hang{animation:none}}
